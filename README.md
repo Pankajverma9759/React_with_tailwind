@@ -1,16 +1,38 @@
-# React + Vite
+# Tailwind CSS Playlist
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+1. Cover all topics
+2. Code on github
+3. Interview Question
+4. Project Development
+5. Examples
+6. shorts
+7. step by step guide
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# what is Tailwind CSS
 
-## React Compiler
+-  CSS framework
+- Almost no need to write different CSS
+- A-lot of avaliable classes for style
+- Every class has work for single utility
+- No need to override css
+- fast development
+- fast performance 
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Better than other CSS Framework ??
+- Its completly depends on the requirements
+- No framework is best until we do not know the requirements
+- But for performance and customisations and saving time this is the one of the best framework
 
-## Expanding the ESLint configuration
+# How we will learn it 
+- Setup ( CND , with Node & NPM )
+- Basics
+- Basic Page Development
+- Customizing Tailwind
+- Responsive UI
+- Task & Project
+- Interview Question
+- Tailwind with React & Angular
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Pre-requisite for Tailwind CSS
+- just Basic understanding of HTML & CSS
